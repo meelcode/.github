@@ -1,7 +1,8 @@
-<a href="https://meelcode.com/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=banner"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meelcode/.github/main/profile/assets/banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/meelcode/.github/main/profile/assets/banner-light.png">
   <img src="https://raw.githubusercontent.com/meelcode/.github/main/profile/assets/banner-light.png" alt="MeelCode. Small tools. Sharp work." width="100%">
-</picture></a>
+</picture>
 
 MeelCode is a web studio. We build websites, online stores, apps, bots and automation for small businesses, and publish some of our own tools as open source.
 
@@ -9,10 +10,11 @@ MeelCode is a web studio. We build websites, online stores, apps, bots and autom
 
 ## Open source
 
-<a href="https://github.com/meelcode/tunnel-share"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meelcode/.github/main/profile/assets/tunnel-share-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/meelcode/.github/main/profile/assets/tunnel-share-light.png">
   <img src="https://raw.githubusercontent.com/meelcode/.github/main/profile/assets/tunnel-share-light.png" alt="Tunnel Share. Send files and folders over Tor. The link works once. For Windows and Linux." width="100%">
-</picture></a>
+</picture>
 
 **[Tunnel Share](https://github.com/meelcode/tunnel-share)** sends a file or a whole folder straight from your computer. No account, no cloud storage, no telemetry. You can add a password, and photos and MP3s lose their metadata on the way out.
 
