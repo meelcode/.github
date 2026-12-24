@@ -1,62 +1,31 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meelcode/.github/main/profile/assets/banner-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/meelcode/.github/main/profile/assets/banner-light.png">
-    <img src="https://raw.githubusercontent.com/meelcode/.github/main/profile/assets/banner-light.png" alt="MeelCode — Small tools. Sharp work." width="100%">
-  </picture>
+<a href="https://meelcode.com/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=banner"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meelcode/.github/main/profile/assets/banner-dark.png">
+  <img src="https://raw.githubusercontent.com/meelcode/.github/main/profile/assets/banner-light.png" alt="MeelCode. Small tools. Sharp work." width="100%">
+</picture></a>
 
-  <h3>Open-source tools from a multilingual web studio.</h3>
+MeelCode is a web studio. We build websites, online stores, apps, bots and automation for small businesses, and publish some of our own tools as open source.
 
-  <p>Fast websites, online stores, web apps, messenger/AI bots, scrapers &amp; automation — plus small tools we build for ourselves.</p>
+**[meelcode.com](https://meelcode.com/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=intro)** · [Pricing](https://meelcode.com/pricing/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=intro) · [contact@meelcode.com](mailto:contact@meelcode.com) · [Telegram](https://t.me/meelcode)
 
-  <p>
-    <a href="https://meelcode.com/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=hero"><b>meelcode.com</b></a>
-    &nbsp;·&nbsp;
-    <a href="mailto:contact@meelcode.com">contact@meelcode.com</a>
-  </p>
-</div>
+## Open source
 
----
+<a href="https://github.com/meelcode/tunnel-share"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meelcode/.github/main/profile/assets/tunnel-share-dark.png">
+  <img src="https://raw.githubusercontent.com/meelcode/.github/main/profile/assets/tunnel-share-light.png" alt="Tunnel Share. Send files and folders over Tor. The link works once. For Windows and Linux." width="100%">
+</picture></a>
 
-## 01 / Open source
+**[Tunnel Share](https://github.com/meelcode/tunnel-share)** sends a file or a whole folder straight from your computer. No account, no cloud storage, no telemetry. You can add a password, and photos and MP3s lose their metadata on the way out.
 
-<table>
-  <tr>
-    <td width="54%" valign="top">
-      <h3>Tunnel Share</h3>
-      <p>Send one local file through a temporary <b>Cloudflare Quick Tunnel over Tor</b>. Optional password encryption, one-time link, QR code, Linux CLI and desktop app.</p>
-      <p><code>MIT</code> <code>Linux</code> <code>No telemetry</code></p>
-      <p><a href="https://github.com/meelcode/tunnel-share/releases/tag/v0.1.0"><b>Download v0.1.0 →</b></a> &nbsp;·&nbsp; <a href="https://github.com/meelcode/tunnel-share">Source on GitHub</a></p>
-      <p><sub>Windows version coming soon.</sub></p>
-    </td>
-    <td width="46%" valign="top">
-      <a href="https://github.com/meelcode/tunnel-share/releases/tag/v0.1.0"><img src="https://raw.githubusercontent.com/meelcode/.github/main/profile/assets/tunnel-share-card.png" alt="Tunnel Share — v0.1.0 available for Linux" width="100%"></a>
-    </td>
-  </tr>
-</table>
+[**Download for Windows and Linux**](https://github.com/meelcode/tunnel-share/releases/latest) · [How it works](https://meelcode.com/tunnel-share/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=tunnel_share) · MIT license
 
-## 02 / How we build open source
+## What we build for clients
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meelcode/.github/main/profile/assets/open-source-banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/meelcode/.github/main/profile/assets/open-source-banner-light.png">
-  <img src="https://raw.githubusercontent.com/meelcode/.github/main/profile/assets/open-source-banner-light.png" alt="How MeelCode builds open source: threat model first, pinned downloads, no telemetry, readable scope" width="100%">
-</picture>
+| Sites and stores | Apps | Bots | Data and automation |
+| :--- | :--- | :--- | :--- |
+| [Company websites](https://meelcode.com/website-development/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=services) | [Web apps and CRM](https://meelcode.com/web-app-development/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=services) | [Chatbots](https://meelcode.com/chatbot-development/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=services) | [Web scraping](https://meelcode.com/web-scraping/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=services) |
+| [Landing pages](https://meelcode.com/landing-page-development/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=services) | [Mobile apps](https://meelcode.com/mobile-app-development/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=services) | [AI assistants](https://meelcode.com/ai-chatbot-development/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=services) | [Price and uptime monitoring](https://meelcode.com/price-and-uptime-monitoring/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=services) |
+| [Online stores](https://meelcode.com/ecommerce-development/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=services) | [Redesign and migration](https://meelcode.com/website-redesign-migration/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=services) | [Telegram Mini Apps](https://meelcode.com/telegram-mini-app-development/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=services) | [Automation and integrations](https://meelcode.com/automation-and-integrations/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=services) |
 
-## 03 / The studio behind the tools
+You get an estimate split into milestones before work starts, and pay for each milestone as it is done. Work in progress is on a staging URL, so you review the real thing. The source code and every account stay with you.
 
-MeelCode is a multilingual web studio for small businesses and independent teams. We build fast websites, online stores, web apps, messenger and AI bots, scrapers and automation that solve a concrete business task — not just look good in a portfolio.
-
-Our process is built around clarity. Before work starts, we agree on the scope, the starting price and what will be delivered; then we work in short cycles and show progress as we go. Standard projects — from a landing page to a messenger bot — launch in days, while larger products are split into clear stages with fixed checkpoints. You always know what is being built, what it costs, and what happens next.
-
-We adapt structure, copy and interface to the market and language of your customers, and keep the technical foundation clean: fast loading, responsive layouts, clear structure, sensible SEO basics and documentation for handover. The same approach carries into our open-source work: small, readable tools with clear limits, pinned dependencies and no telemetry.
-
-**What we build:** websites · online stores · web apps &amp; CRM · messenger bots · AI assistants · Mini Apps · scrapers &amp; checkers · business automation · social automation · mobile apps · redesign &amp; migration · VPN &amp; proxy setups.
-
-<a href="https://meelcode.com/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=studio"><b>Start a project →</b></a>
-
----
-
-<div align="center">
-  <sub>MEELCODE · MULTILINGUAL WEB STUDIO · <a href="https://meelcode.com/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=footer">MEELCODE.COM</a></sub>
-</div>
+**[Tell us about your project](https://meelcode.com/contact/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=cta)**. A couple of sentences is enough.
