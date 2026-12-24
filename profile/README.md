@@ -4,6 +4,8 @@
   <img src="https://raw.githubusercontent.com/meelcode/.github/main/profile/assets/banner-light.png" alt="MeelCode. Small tools. Sharp work." width="100%">
 </picture>
 
+<br>
+
 MeelCode is a web studio. We build websites, online stores, apps, bots and automation for small businesses, and publish some of our own tools as open source.
 
 **[meelcode.com](https://meelcode.com/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=intro)** · [Pricing](https://meelcode.com/pricing/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=intro) · [contact@meelcode.com](mailto:contact@meelcode.com) · [Telegram](https://t.me/meelcode)
@@ -16,7 +18,9 @@ MeelCode is a web studio. We build websites, online stores, apps, bots and autom
   <img src="https://raw.githubusercontent.com/meelcode/.github/main/profile/assets/tunnel-share-light.png" alt="Tunnel Share. Send files and folders over Tor. The link works once. For Windows and Linux." width="100%">
 </picture>
 
-**[Tunnel Share](https://github.com/meelcode/tunnel-share)** sends a file or a whole folder straight from your computer. No account, no cloud storage, no telemetry. You can add a password, and photos and MP3s lose their metadata on the way out.
+<br>
+
+**[Tunnel Share](https://github.com/meelcode/tunnel-share)** sends a file or a whole folder straight from your computer. No account, no cloud storage, no telemetry. You can add a password, and metadata is removed from JPEG, PNG, WebP, GIF and MP3 files.
 
 [**Download for Windows and Linux**](https://github.com/meelcode/tunnel-share/releases/latest) · [How it works](https://meelcode.com/tunnel-share/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=tunnel_share) · MIT license
 
